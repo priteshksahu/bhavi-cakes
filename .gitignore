@@ -1,0 +1,25 @@
+node_modules/
+dist/
+_sheets/
+.env*
+!.env.example
+
+# Original phone photos stay on your computer. The website uses
+# the compressed copies in public/photos.
+/IMG_*.jpg
+/IMG-*.jpg
+
+# Original cake photos stay local inside the category folders.
+/*/*.jpg
+/*/*.jpeg
+/*/*.png
+/*/*.webp
+!/categories/*.jpg
+!/categories/*.jpeg
+!/categories/*.png
+!/categories/*.webp
+!/categories/*.JPG
+!/categories/*.JPEG
+!/categories/*.PNG
+!/categories/*.WEBP
+!/public/logo.png
