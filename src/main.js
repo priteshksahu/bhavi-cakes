@@ -518,6 +518,14 @@ function setupNav() {
 
   toggle.addEventListener("click", () => setOpen(!menu.classList.contains("is-open")));
   menu.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => setOpen(false)));
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape" || !menu.classList.contains("is-open")) return;
+    setOpen(false);
+    toggle.focus();
+  });
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 980 && menu.classList.contains("is-open")) setOpen(false);
+  });
 
   const onScroll = () => header.classList.toggle("is-scrolled", window.scrollY > 8);
   onScroll();
